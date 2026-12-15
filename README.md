@@ -1,12 +1,12 @@
 # vibe crawl legal pages
 
-Public pages for the vibe crawl NYC app (called what's the vibe? until November 19, 2026), served by GitHub Pages:
+Public pages for the vibe crawl NYC app, served by GitHub Pages:
 
-- Privacy policy: https://adamocasio.github.io/whats-the-vibe-legal/privacy/
-- Terms of use: https://adamocasio.github.io/whats-the-vibe-legal/terms/
-- Support (the home page, the App Store's Support URL): https://adamocasio.github.io/whats-the-vibe-legal/
-- Get the app: https://adamocasio.github.io/whats-the-vibe-legal/get/ forwards to the public TestFlight link
-  (`https://testflight.apple.com/join/Da4VhdAN`). Printed QR codes point here, so keep this URL and change only
+- Privacy policy: https://adamocasio.github.io/vibe-crawl-legal/privacy/
+- Terms of use: https://adamocasio.github.io/vibe-crawl-legal/terms/
+- Support (the home page, the App Store's Support URL): https://adamocasio.github.io/vibe-crawl-legal/
+- Get the app: https://adamocasio.github.io/vibe-crawl-legal/get/ forwards to the public TestFlight link
+  (`https://testflight.apple.com/join/Da4VhdAN`). Existing printed QR codes use the original site’s /get/ address. Keep that address working and change only
   where `get/index.html` sends people (its three links), for example to the App Store listing at launch.
 
 Their sources are `PRIVACY_POLICY.md` and `TERMS_OF_USE.md` in the app's (private) repository; change
